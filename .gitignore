@@ -1,0 +1,5 @@
+*.part
+*.log
+*.err
+missing_ids.txt
+episodes/*.info.json
